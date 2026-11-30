@@ -12,7 +12,6 @@ https://discord.gg/hX4sbTbXyM
 
 ]]
 
--- Recovered protected-program operations; original local names are unavailable.
 local screenGui = Instance.new("ScreenGui")
 local coreGui = game:GetService("CoreGui")
 screenGui.Parent = coreGui

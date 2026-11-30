@@ -493,7 +493,7 @@ def readablesource(body):
         for e in walk(s):
             if e.tag == 'var' and e['name'] in renames:
                 e.d['name'] = renames[e['name']]
-    lines = ['-- Recovered protected-program operations; original local names are unavailable.']
+    lines = []
     for s in body:
         if s.tag == 'local':
             lines.append('local ' + ', '.join((pretty(x) for x in s['names'])) + ' = ' + ', '.join((pretty(v) for v in s['values'])))

@@ -12,6 +12,5 @@ https://discord.gg/hX4sbTbXyM
 
 ]]
 
--- Recovered protected-program operations; original local names are unavailable.
 print("voltfuscator roblox executer runtime ultra")
 return
